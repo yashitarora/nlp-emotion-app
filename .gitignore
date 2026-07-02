@@ -1,0 +1,50 @@
+# ─────────── Python ───────────
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# ─────────── Virtual envs ───────────
+.venv/
+venv/
+env/
+ENV/
+.conda/
+
+# ─────────── IDEs / editors ───────────
+.idea/
+.vscode/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# ─────────── Jupyter ───────────
+.ipynb_checkpoints/
+profile_default/
+ipython_config.py
+
+# ─────────── Streamlit ───────────
+.streamlit/secrets.toml
+
+# ─────────── Project artifacts that are reproducible ───────────
+# (keep models/ & data/ tracked in this repo, but ignore noise)
+*.log
+*.tmp
+*.bak
