@@ -41,7 +41,6 @@ profile_default/
 ipython_config.py
 
 # ─────────── Streamlit ───────────
-.streamlit/secrets.toml
 
 # ─────────── Project artifacts that are reproducible ───────────
 # (keep models/ & data/ tracked in this repo, but ignore noise)
